@@ -1,0 +1,76 @@
+{
+  "model": "D:\\webs\\deteksi-buahh\\models\\buah_4kelas.pt",
+  "test_images": 180,
+  "accuracy": 0.9,
+  "classification_report": {
+    "alpukat_busuk": {
+      "precision": 0.9411764705882353,
+      "recall": 0.7619047619047619,
+      "f1-score": 0.8421052631578947,
+      "support": 21.0
+    },
+    "alpukat_segar": {
+      "precision": 0.9130434782608695,
+      "recall": 1.0,
+      "f1-score": 0.9545454545454546,
+      "support": 42.0
+    },
+    "pepaya_busuk": {
+      "precision": 0.8064516129032258,
+      "recall": 0.78125,
+      "f1-score": 0.7936507936507936,
+      "support": 32.0
+    },
+    "pepaya_segar": {
+      "precision": 0.9186046511627907,
+      "recall": 0.9294117647058824,
+      "f1-score": 0.9239766081871345,
+      "support": 85.0
+    },
+    "accuracy": 0.9,
+    "macro avg": {
+      "precision": 0.8948190532287803,
+      "recall": 0.8681416316526611,
+      "f1-score": 0.8785695298853193,
+      "support": 180.0
+    },
+    "weighted avg": {
+      "precision": 0.9000021051724995,
+      "recall": 0.9,
+      "f1-score": 0.8983886483886484,
+      "support": 180.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      16,
+      3,
+      0,
+      2
+    ],
+    [
+      0,
+      42,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      25,
+      5
+    ],
+    [
+      0,
+      0,
+      6,
+      79
+    ]
+  ],
+  "labels": [
+    "alpukat_busuk",
+    "alpukat_segar",
+    "pepaya_busuk",
+    "pepaya_segar"
+  ]
+}

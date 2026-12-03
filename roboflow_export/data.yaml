@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+names: ['alpukat_busuk', 'alpukat_segar', 'pepaya_busuk', 'pepaya_segar']
+
+roboflow:
+  workspace: celines-workspace-avqpo
+  project: fruit-inspection-d6ddf
+  version: 1
+  license: Private
+  url: https://app.roboflow.com/celines-workspace-avqpo/fruit-inspection-d6ddf/1

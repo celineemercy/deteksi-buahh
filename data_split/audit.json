@@ -1,0 +1,77 @@
+{
+  "source_count": {
+    "alpukat_segar": 276,
+    "alpukat_busuk": 144,
+    "pepaya_segar": 567,
+    "pepaya_busuk": 216
+  },
+  "unique_count": {
+    "alpukat_segar": 275,
+    "alpukat_busuk": 144,
+    "pepaya_segar": 563,
+    "pepaya_busuk": 212
+  },
+  "split_count": {
+    "alpukat_segar": {
+      "train": 192,
+      "val": 41,
+      "test": 42
+    },
+    "alpukat_busuk": {
+      "train": 101,
+      "val": 22,
+      "test": 21
+    },
+    "pepaya_segar": {
+      "train": 394,
+      "val": 84,
+      "test": 85
+    },
+    "pepaya_busuk": {
+      "train": 148,
+      "val": 32,
+      "test": 32
+    }
+  },
+  "invalid": [],
+  "duplicate": [
+    {
+      "file": "D:\\webs\\deteksi-buahh\\Fresh_Alpukat-20261203T015145Z-1-001\\Fresh_Alpukat\\unripe_avocado_056_jpg.rf.48377c29b4b889807d10b5ed77846780.jpg",
+      "same_as": "D:\\webs\\deteksi-buahh\\Fresh_Alpukat-20261203T015145Z-1-001\\Fresh_Alpukat\\ripe_avocado_052_jpg.rf.d4e7d7a0c1a67e19a5a9b47b1991a865.jpg"
+    },
+    {
+      "file": "D:\\webs\\deteksi-buahh\\Fresh_Papaya-20261203T014003Z-1-001\\Fresh_Papaya\\papaya_unripe_005_jpg.rf.126137e3392627e81877f4258bf56a2c.jpg",
+      "same_as": "D:\\webs\\deteksi-buahh\\Fresh_Papaya-20261203T014003Z-1-001\\Fresh_Papaya\\papaya_ripe_033_jpg.rf.8b98145ce9a5621963fec6fad3dff609.jpg"
+    },
+    {
+      "file": "D:\\webs\\deteksi-buahh\\Fresh_Papaya-20261203T014003Z-1-001\\Fresh_Papaya\\papaya_unripe_007_jpg.rf.b1293fc9872238284edf5a185cccbad1.jpg",
+      "same_as": "D:\\webs\\deteksi-buahh\\Fresh_Papaya-20261203T014003Z-1-001\\Fresh_Papaya\\papaya_ripe_026_jpg.rf.f6e9e8b1a575aabcf2131270f77541a3.jpg"
+    },
+    {
+      "file": "D:\\webs\\deteksi-buahh\\Fresh_Papaya-20261203T014003Z-1-001\\Fresh_Papaya\\papaya_unripe_098_jpg.rf.07c0bd1e458462ffb87998e31b3bbe16.jpg",
+      "same_as": "D:\\webs\\deteksi-buahh\\Fresh_Papaya-20261203T014003Z-1-001\\Fresh_Papaya\\papaya_ripe_211_jpg.rf.cfdc6a93880c7ad99d167b06b5514007.jpg"
+    },
+    {
+      "file": "D:\\webs\\deteksi-buahh\\Fresh_Papaya-20261203T014003Z-1-001\\Fresh_Papaya\\raw_papaya-7-_jpg.rf.0da34b4cfed1a35006debc0e40083010.jpg",
+      "same_as": "D:\\webs\\deteksi-buahh\\Fresh_Papaya-20261203T014003Z-1-001\\Fresh_Papaya\\papaya_unripe_011_jpg.rf.fd67209b3c1e237a3a7e511cdebc5eea.jpg"
+    },
+    {
+      "file": "D:\\webs\\deteksi-buahh\\Rotten_Papaya-20261203T015143Z-1-001\\Rotten_Papaya\\rotten_papaya-12-_jpg.rf.d4535fc1abc1a6951c066f0e2f6cb8f1.jpg",
+      "same_as": "D:\\webs\\deteksi-buahh\\Rotten_Papaya-20261203T015143Z-1-001\\Rotten_Papaya\\papaya_rotten_095_jpg.rf.266ba9c5308ec2259e78c83c8091e538.jpg"
+    },
+    {
+      "file": "D:\\webs\\deteksi-buahh\\Rotten_Papaya-20261203T015143Z-1-001\\Rotten_Papaya\\rotten_papaya-13-_jpg.rf.f4aeebc88f15d001ca8742ffb662ba0d.jpg",
+      "same_as": "D:\\webs\\deteksi-buahh\\Rotten_Papaya-20261203T015143Z-1-001\\Rotten_Papaya\\papaya_rotten_139_jpg.rf.bf126bc959a025937e87b8c5cbcac0fe.jpg"
+    },
+    {
+      "file": "D:\\webs\\deteksi-buahh\\Rotten_Papaya-20261203T015143Z-1-001\\Rotten_Papaya\\rotten_papaya-14-_jpg.rf.be209ac0638616f866d0c2aaf9608399.jpg",
+      "same_as": "D:\\webs\\deteksi-buahh\\Rotten_Papaya-20261203T015143Z-1-001\\Rotten_Papaya\\papaya_rotten_043_jpg.rf.58f5c58b2bd62691a3b1cf8bcea2c5fd.jpg"
+    },
+    {
+      "file": "D:\\webs\\deteksi-buahh\\Rotten_Papaya-20261203T015143Z-1-001\\Rotten_Papaya\\rotten_papaya-9-_jpg.rf.3d4983306407caf9b8d41a66a03e94df.jpg",
+      "same_as": "D:\\webs\\deteksi-buahh\\Rotten_Papaya-20261203T015143Z-1-001\\Rotten_Papaya\\papaya_rotten_044_jpg.rf.2ab14a53439f3374644981e2cccb8bff.jpg"
+    }
+  ],
+  "conflict": [],
+  "seed": 42
+}

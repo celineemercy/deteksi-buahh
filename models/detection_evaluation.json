@@ -1,0 +1,33 @@
+{
+  "split": "test",
+  "images": 119,
+  "map50": 0.7687,
+  "map50_95": 0.7094,
+  "per_class": {
+    "alpukat_busuk": {
+      "precision": 0.6614,
+      "recall": 0.6985,
+      "map50": 0.6658,
+      "map50_95": 0.6482
+    },
+    "alpukat_segar": {
+      "precision": 0.6106,
+      "recall": 0.9266,
+      "map50": 0.7712,
+      "map50_95": 0.7073
+    },
+    "pepaya_busuk": {
+      "precision": 0.8136,
+      "recall": 0.5217,
+      "map50": 0.7684,
+      "map50_95": 0.7261
+    },
+    "pepaya_segar": {
+      "precision": 0.8927,
+      "recall": 0.7563,
+      "map50": 0.8693,
+      "map50_95": 0.7559
+    }
+  },
+  "model": "D:\\webs\\deteksi-buahh\\models\\buah_detector.pt"
+}
